@@ -1,0 +1,2 @@
+# ankmandala-names
+Numerology
